@@ -9,9 +9,9 @@ I completed the assigned methods for handling moves, checking wins and draws, co
 X has all four corners. O has all four edges. When X plays the last empty square in the center, both diagonals are complete.
 
 <p align="center">
-  <img src="before.png" width="42%" alt="X has the corners and O has the edges. Only the center is empty.">
+  <img src="demo/before.png" width="42%" alt="X has the corners and O has the edges. Only the center is empty.">
   &nbsp;&nbsp;
-  <img src="after.png" width="42%" alt="X wins in the center. The board highlights both diagonals.">
+  <img src="demo/after.png" width="42%" alt="X wins in the center. The board highlights both diagonals.">
 </p>
 
 Finding one winning line is enough to decide who won. To show both diagonals, I checked all eight possible lines and stored each match in a list. The interface draws each line between the centers of the first and last squares so it stays aligned when the window changes size.
@@ -20,16 +20,16 @@ Finding one winning line is enough to decide who won. To show both diagonals, I 
 
 Use a desktop computer with a Java Development Kit (JDK). The project compiles with JDK 21 and uses only the Java standard library.
 
-Open Terminal in the folder containing the four Java files and run these commands.
+Open Terminal in the project folder that contains `src` and `demo`. Run these two commands.
 
 ```sh
-javac -encoding UTF-8 -d out *.java
+javac -encoding UTF-8 -d out src/*.java
 java -cp out TicTacToe
 ```
 
-You can also open the folder in a Java IDE and run the `main` method in [TicTacToe.java](TicTacToe.java).
+You can also open the project in a Java IDE, mark `src` as the source folder if needed, and run the `main` method in [TicTacToe.java](src/TicTacToe.java).
 
-**Try the double win.** In two-player mode, click **Load game**, choose [last-move.txt](last-move.txt) and play the center square. Click **New game** to clear the board and both lines.
+**Try the double win.** In two-player mode, click **Load game**, choose [demo/last-move.txt](demo/last-move.txt) and play the center square. Click **New game** to clear the board and both lines.
 
 ## How to play
 
@@ -42,7 +42,7 @@ You can also open the folder in a Java IDE and run the `main` method in [TicTacT
 
 | File | Starter code | My changes |
 | --- | --- | --- |
-| [Board.java](Board.java) | Swing window, board buttons and controls | Completed the display of X and O, restyled the board, made the save and load controls visible and added winning lines that clear on restart. |
-| [TicTacToe.java](TicTacToe.java) | Board state, player constants and methods for starting a game and switching modes | Handled turns, checked results, connected saving and loading, and passed all winning lines to the board. |
-| [ComputerPlayer.java](ComputerPlayer.java) | Method skeletons and a strategy specified in the assignment | Wrote the methods that check possible moves and choose a square. |
-| [TicTacToeFileIO.java](TicTacToeFileIO.java) | Methods for saving, loading and validating positions | Adjusted the validation call so it checks the temporary board being tested. |
+| [Board.java](src/Board.java) | Swing window, board buttons and controls | Completed the display of X and O, restyled the board, made the save and load controls visible and added winning lines that clear on restart. |
+| [TicTacToe.java](src/TicTacToe.java) | Board state, player constants and methods for starting a game and switching modes | Handled turns, checked results, connected saving and loading, and passed all winning lines to the board. |
+| [ComputerPlayer.java](src/ComputerPlayer.java) | Method skeletons and a strategy specified in the assignment | Wrote the methods that check possible moves and choose a square. |
+| [TicTacToeFileIO.java](src/TicTacToeFileIO.java) | Methods for saving, loading and validating positions | Adjusted the validation call so it checks the temporary board being tested. |
