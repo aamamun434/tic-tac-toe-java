@@ -1,6 +1,6 @@
 # Tic-Tac-Toe in Java
 
-I completed this assignment for Programming 1 at HSWT. My professor provided the starter code, including the project structure, the basic Java Swing interface and the utility for reading, writing and validating saved games.
+I completed this project for Programming 1 at HSWT. My professor provided the starter code, including the project structure, the basic Java Swing interface and the utility for reading, writing and validating saved games.
 
 I completed the assigned methods for handling moves, checking wins and draws, controlling the computer opponent and connecting the game to the file utility. I also redesigned the interface and added a visual highlight for every winning line.
 
